@@ -246,7 +246,7 @@ async function main() {
   requestAnimationFrame(loop);
 }
 // ---- nhạc: thử phát ngay; nếu trình duyệt chặn thì phát ở lần chạm đầu tiên
-const MUSIC = "";
+const MUSIC = "music.m4a";
 if (MUSIC) {
   const au = new Audio(MUSIC), btn = $("snd"); au.loop = true; au.preload = "auto";
   let want = true;
